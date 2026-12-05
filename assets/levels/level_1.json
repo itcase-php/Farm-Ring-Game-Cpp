@@ -1,0 +1,358 @@
+{
+  "alternateSeed": 32800005,
+  "artFont": "font/PoetsenOne.ttf",
+  "canvas": {
+    "height": 1600,
+    "width": 900
+  },
+  "capacities": {
+    "Large": 4,
+    "Medium": 3,
+    "Small": 2
+  },
+  "carTextures": [
+    "textures/car_08.png",
+    "textures/car_00.png",
+    "textures/car_16.png"
+  ],
+  "cars": [
+    {
+      "color": "orange",
+      "direction": "Up",
+      "height": 3,
+      "id": 0,
+      "size": "Medium",
+      "width": 2,
+      "x": 9,
+      "y": 7
+    },
+    {
+      "color": "yellow",
+      "direction": "Up",
+      "height": 2,
+      "id": 1,
+      "size": "Small",
+      "width": 2,
+      "x": 0,
+      "y": 2
+    },
+    {
+      "color": "red",
+      "direction": "Up",
+      "height": 4,
+      "id": 2,
+      "size": "Large",
+      "width": 2,
+      "x": 11,
+      "y": 6
+    },
+    {
+      "color": "orange",
+      "direction": "Right",
+      "height": 2,
+      "id": 3,
+      "size": "Medium",
+      "width": 3,
+      "x": 3,
+      "y": 8
+    },
+    {
+      "color": "red",
+      "direction": "Right",
+      "height": 2,
+      "id": 4,
+      "size": "Medium",
+      "width": 3,
+      "x": 8,
+      "y": 3
+    },
+    {
+      "color": "red",
+      "direction": "Right",
+      "height": 2,
+      "id": 5,
+      "size": "Small",
+      "width": 2,
+      "x": 4,
+      "y": 2
+    },
+    {
+      "color": "orange",
+      "direction": "Up",
+      "height": 2,
+      "id": 6,
+      "size": "Small",
+      "width": 2,
+      "x": 4,
+      "y": 0
+    },
+    {
+      "color": "yellow",
+      "direction": "Right",
+      "height": 2,
+      "id": 7,
+      "size": "Medium",
+      "width": 3,
+      "x": 6,
+      "y": 8
+    },
+    {
+      "color": "green",
+      "direction": "Up",
+      "height": 2,
+      "id": 8,
+      "size": "Small",
+      "width": 2,
+      "x": 2,
+      "y": 6
+    },
+    {
+      "color": "yellow",
+      "direction": "Up",
+      "height": 4,
+      "id": 9,
+      "size": "Large",
+      "width": 2,
+      "x": 6,
+      "y": 0
+    },
+    {
+      "color": "yellow",
+      "direction": "Up",
+      "height": 3,
+      "id": 10,
+      "size": "Medium",
+      "width": 2,
+      "x": 8,
+      "y": 0
+    },
+    {
+      "color": "green",
+      "direction": "Right",
+      "height": 2,
+      "id": 11,
+      "size": "Medium",
+      "width": 3,
+      "x": 10,
+      "y": 0
+    },
+    {
+      "color": "green",
+      "direction": "Right",
+      "height": 2,
+      "id": 12,
+      "size": "Small",
+      "width": 2,
+      "x": 11,
+      "y": 2
+    },
+    {
+      "color": "red",
+      "direction": "Right",
+      "height": 2,
+      "id": 13,
+      "size": "Small",
+      "width": 2,
+      "x": 6,
+      "y": 4
+    },
+    {
+      "color": "green",
+      "direction": "Right",
+      "height": 2,
+      "id": 14,
+      "size": "Large",
+      "width": 4,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "color": "orange",
+      "direction": "Up",
+      "height": 4,
+      "id": 15,
+      "size": "Large",
+      "width": 2,
+      "x": 4,
+      "y": 4
+    },
+    {
+      "color": "red",
+      "direction": "Right",
+      "height": 2,
+      "id": 16,
+      "size": "Medium",
+      "width": 3,
+      "x": 0,
+      "y": 8
+    },
+    {
+      "color": "yellow",
+      "direction": "Up",
+      "height": 2,
+      "id": 17,
+      "size": "Small",
+      "width": 2,
+      "x": 2,
+      "y": 4
+    },
+    {
+      "color": "orange",
+      "direction": "Right",
+      "height": 2,
+      "id": 18,
+      "size": "Small",
+      "width": 2,
+      "x": 9,
+      "y": 5
+    },
+    {
+      "color": "orange",
+      "direction": "Up",
+      "height": 2,
+      "id": 19,
+      "size": "Small",
+      "width": 2,
+      "x": 11,
+      "y": 4
+    },
+    {
+      "color": "green",
+      "direction": "Right",
+      "height": 2,
+      "id": 20,
+      "size": "Medium",
+      "width": 3,
+      "x": 6,
+      "y": 6
+    },
+    {
+      "color": "red",
+      "direction": "Right",
+      "height": 2,
+      "id": 21,
+      "size": "Small",
+      "width": 2,
+      "x": 2,
+      "y": 2
+    },
+    {
+      "color": "green",
+      "direction": "Up",
+      "height": 2,
+      "id": 22,
+      "size": "Small",
+      "width": 2,
+      "x": 0,
+      "y": 6
+    },
+    {
+      "color": "yellow",
+      "direction": "Up",
+      "height": 2,
+      "id": 23,
+      "size": "Small",
+      "width": 2,
+      "x": 0,
+      "y": 4
+    }
+  ],
+  "chineseFont": "font/NotoSansCJKsc-Regular.otf",
+  "fruitTextures": [
+    "textures/fruit_09.png",
+    "fruits/pineapple.png",
+    "textures/fruit_06.png",
+    "textures/fruit_08.png"
+  ],
+  "geometry": {
+    "center": [
+      450,
+      520
+    ],
+    "endAngles": [
+      14,
+      14,
+      14,
+      14
+    ],
+    "fruitSizes": [
+      57,
+      68,
+      81,
+      97
+    ],
+    "radialAspectY": 0.96,
+    "radii": [
+      215,
+      267,
+      329,
+      400
+    ],
+    "roadWidth": 900,
+    "waitingY": 842
+  },
+  "levelId": "ring_1",
+  "parking": {
+    "cellSize": 44,
+    "columns": 13,
+    "rows": 10,
+    "x": 112,
+    "y": 1000
+  },
+  "propUses": [
+    1,
+    1,
+    1
+  ],
+  "revision": 20,
+  "ringColors": [
+    "green",
+    "yellow",
+    "orange",
+    "red"
+  ],
+  "rings": 4,
+  "roadTexture": "textures/road.png",
+  "schemaVersion": 1,
+  "seed": 82793742,
+  "slotCount": 5,
+  "slotExpansions": 1,
+  "slotsPerRing": 16,
+  "stage": "stage-a",
+  "timing": {
+    "exitSpeed": 9.2,
+    "joinDuration": 1.391304347826087,
+    "leaveDuration": 0.391304347826087,
+    "mergeHeadway": 0.4,
+    "pickDuration": 0.32,
+    "refillDuration": 0.18,
+    "returnDuration": 1.391304347826087,
+    "roadSpeed": 483
+  },
+  "winningSequence": [
+    11,
+    12,
+    2,
+    0,
+    7,
+    3,
+    16,
+    22,
+    8,
+    23,
+    1,
+    19,
+    4,
+    17,
+    18,
+    20,
+    13,
+    15,
+    10,
+    9,
+    5,
+    6,
+    14,
+    21
+  ]
+}
