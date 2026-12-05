@@ -1,0 +1,32 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {"major": 3, "minor": 25, "patch": 0},
+  "configurePresets": [
+    {
+      "name": "core",
+      "displayName": "Core logic and tests (no game media needed)",
+      "binaryDir": "${sourceDir}/out/build/core",
+      "cacheVariables": {"BUILD_TESTING": "ON", "FARM_BUILD_APP": "OFF", "FARM_OFFLINE": "ON",
+        "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreaded$<$<CONFIG:Debug>:Debug>"}
+    },
+    {
+      "name": "game",
+      "inherits": "core",
+      "displayName": "Full game (local media required)",
+      "binaryDir": "${sourceDir}/out/build/game",
+      "cacheVariables": {"FARM_BUILD_APP": "ON", "FARM_OFFLINE": "OFF"}
+    }
+  ],
+  "buildPresets": [
+    {"name": "core-debug", "configurePreset": "core", "configuration": "Debug", "jobs": 8},
+    {"name": "core-release", "configurePreset": "core", "configuration": "Release", "jobs": 8},
+    {"name": "game-debug", "configurePreset": "game", "configuration": "Debug", "jobs": 8},
+    {"name": "game-release", "configurePreset": "game", "configuration": "Release", "jobs": 8}
+  ],
+  "testPresets": [
+    {"name": "core-debug", "configurePreset": "core", "configuration": "Debug", "output": {"outputOnFailure": true}},
+    {"name": "core-release", "configurePreset": "core", "configuration": "Release", "output": {"outputOnFailure": true}},
+    {"name": "game-debug", "configurePreset": "game", "configuration": "Debug", "output": {"outputOnFailure": true}},
+    {"name": "game-release", "configurePreset": "game", "configuration": "Release", "output": {"outputOnFailure": true}}
+  ]
+}
